@@ -1,7 +1,7 @@
 --=========================================================
 -- MM2 v9.4 | conteo por toque real, carga minima
 --=========================================================
-local INVITE = "https://discord.gg/fzhdeDjsU"   -- <-- cambia esto por tu link
+local INVITE = "https://discord.gg/j5h9GYyGN"   -- <-- cambia esto por tu link
 
 local Players   = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
