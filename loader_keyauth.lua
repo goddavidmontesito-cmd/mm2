@@ -4,7 +4,7 @@
 =========================================================]]
 
 local CONFIG = {
-    Name      = "Aplicación de Davibaez",
+    Name      = "Davibaez's Application",
     OwnerId   = "Fm7q2Eg5SH",
     Version   = "1.0",
     URL       = "https://raw.githubusercontent.com/goddavidmontesito-cmd/mm2/refs/heads/main/x7k2q.lua",
